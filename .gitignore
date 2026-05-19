@@ -1,0 +1,7 @@
+node_modules
+dist
+.npm-cache
+card-news-app.html
+open-card-news-app.bat
+standalone-note.txt
+tsconfig.tsbuildinfo
